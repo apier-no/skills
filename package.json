@@ -1,0 +1,22 @@
+{
+  "name": "apier-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent skills for Norwegian company data, copied from apier.no.",
+  "license": "MIT-0",
+  "homepage": "https://www.apier.no",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apier-no/skills.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "sync": "node scripts/sync.mjs",
+    "check": "node scripts/sync.mjs --check",
+    "clawhub": "node scripts/clawhub.mjs"
+  }
+}
